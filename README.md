@@ -74,13 +74,13 @@ from ad_math_utils import (
     break_even_roas, target_cpa, sample_size_for_ad_test, cost_cap_sufficiency_check,
 )
 
-aov, cogs, other = 58.0, 24.6, 3.2          # one order, in your currency
-cmr = (aov - cogs - other) / aov             # 0.521 contribution margin
+aov, cogs, other = 58.0, 24.6, 3.2              # one order, in your currency
+cmr = (aov - cogs - other) / aov                 # 0.5207 contribution margin
 
-break_even_roas(cmr)                         # 1.92  — spend above this and you lose money
-target_cpa(aov, cmr, 0.10)                   # 24.40 — CPA that still keeps 10% of revenue
-sample_size_for_ad_test(0.026, 0.15)         # per_variant 28039, total 56078
-cost_cap_sufficiency_check(13.4, 210)        # sufficient True, 110 results/week
+round(break_even_roas(cmr), 2)                   # 1.92  — spend above this and you lose money
+round(target_cpa(aov, cmr, 0.10), 2)             # 24.4  — CPA that still keeps 10% of revenue
+sample_size_for_ad_test(0.026, 0.15).per_variant # 28039 — per variant, so 56078 visitors total
+cost_cap_sufficiency_check(13.4, 210).sufficient # True  — 110 results/week at this budget
 ```
 
 JavaScript — the same inputs, the same numbers:
@@ -93,10 +93,10 @@ import {
 const [aov, cogs, other] = [58, 24.6, 3.2];
 const cmr = (aov - cogs - other) / aov;
 
-breakEvenRoas(cmr);                                  // 1.92
-targetCpa(aov, cmr, 0.1);                            // 24.40
-sampleSizeForAdTest(0.026, 0.15).per_variant;        // 28039
-costCapSufficiencyCheck(13.4, 210).sufficient;       // true
+breakEvenRoas(cmr).toFixed(2);                          // '1.92'
+targetCpa(aov, cmr, 0.1).toFixed(2);                    // '24.40'
+sampleSizeForAdTest(0.026, 0.15).per_variant;           // 28039
+costCapSufficiencyCheck(13.4, 210).sufficient;          // true
 ```
 
 Runnable versions: [`examples/python_example.py`](examples/python_example.py) and
