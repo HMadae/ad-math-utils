@@ -270,6 +270,8 @@ def sample_size_for_ad_test(
         raise ValueError(f"alpha must be between 0 and 1, got {alpha}")
     if not 0 < power < 1:
         raise ValueError(f"power must be between 0 and 1, got {power}")
+    if mde == 0:
+        raise ValueError("min_detectable_effect must not be 0")
 
     p2 = p1 * (1.0 + mde) if relative else p1 + mde
     if not 0 < p2 < 1:
@@ -277,10 +279,6 @@ def sample_size_for_ad_test(
             "min_detectable_effect produces an impossible treatment rate: "
             f"baseline {p1} becomes {p2}"
         )
-    if not relative and mde == 0:
-        raise ValueError("min_detectable_effect must not be 0")
-    if relative and mde == 0:
-        raise ValueError("min_detectable_effect must not be 0")
 
     z_alpha = _NORMAL.inv_cdf(1.0 - alpha / 2.0)
     z_power = _NORMAL.inv_cdf(power)
