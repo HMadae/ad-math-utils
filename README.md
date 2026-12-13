@@ -140,6 +140,9 @@ The same formulas, without installing anything:
 - [ROAS break-even calculator](https://hmadae.github.io/tools/roas-breakeven-calculator.html) — contribution margin to break-even ROAS and max CPA
 - [Ad test budget calculator](https://hmadae.github.io/tools/ad-test-budget-calculator.html) — sample size, test duration and budget for a creative or landing-page test
 - [Ad account audit](https://hmadae.github.io/tools/ad-account-audit.html) — a checklist pass over structure, tracking and bidding before you trust any of the numbers above
+- [Discount, bundle & LTV:CAC calculator](https://hmadae.github.io/tools/discount-bundle-ltv-calculator.html) — what a discount, a 2- or 3-unit bundle and a repeat customer leave: the break-even ROAS a promotion demands, the deepest extra bundle discount your shipping can carry, and LTV:CAC with payback in months
+
+All four calculators and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 When the inputs have to come from the platforms rather than from your own books,
 these collect them (pay per result, no subscription):
