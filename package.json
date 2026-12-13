@@ -1,0 +1,51 @@
+{
+  "name": "ad-math-utils",
+  "version": "0.1.0",
+  "description": "Zero-dependency ad math for e-commerce: break-even ROAS, target CPA, A/B test sample size, cost-cap budget checks. Same numbers in JS/TS and Python.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/core.cjs",
+  "module": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/core.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "performance-marketing",
+    "roas",
+    "roas-calculator",
+    "target-cpa",
+    "ecommerce",
+    "ad-tech",
+    "meta-ads",
+    "google-ads",
+    "ab-testing",
+    "sample-size"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Madae Studio",
+  "homepage": "https://hmadae.github.io/tools/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HMadae/ad-math-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HMadae/ad-math-utils/issues"
+  }
+}
