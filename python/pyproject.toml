@@ -36,5 +36,8 @@ Source = "https://github.com/HMadae/ad-math-utils"
 [tool.setuptools]
 packages = ["ad_math_utils"]
 
+[tool.setuptools.package-data]
+ad_math_utils = ["py.typed"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
