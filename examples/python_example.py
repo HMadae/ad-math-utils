@@ -1,9 +1,16 @@
 """Prints a short ad-math check for one e-commerce product.
 
     python3 examples/python_example.py
-"""
 
-from ad_math_utils import (
+Runs straight from a clone: the two lines below put python/ on the path so the
+package does not have to be installed first. Drop them once you have pip-installed it.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "python"))
+
+from ad_math_utils import (  # noqa: E402
     break_even_roas,
     cost_cap_sufficiency_check,
     cpa_for_target_roas,

@@ -44,7 +44,23 @@ from ad_math_utils import break_even_roas, sample_size_for_ad_test
 ```
 
 If you would rather copy a file than add a dependency, `src/core.cjs` and
-`python/ad_math_utils/__init__.py` are each self-contained.
+`python/ad_math_utils/__init__.py` are each self-contained: drop one into your project
+and import it by path — every function, no install and no lockfile entry.
+
+### Check it in sixty seconds
+
+No install, no build step — clone and run the two example scripts, which print the same
+numbers from the same inputs:
+
+```bash
+git clone --depth 1 https://github.com/HMadae/ad-math-utils.git
+cd ad-math-utils
+python3 examples/python_example.py     # Python 3.9+, standard library only
+node examples/node_example.mjs         # Node 18+
+```
+
+Both test suites also run straight from the clone (`cd python && python3 -m pytest -q`,
+`node --test`); see [Development](#development).
 
 ## What each function answers
 
@@ -135,14 +151,30 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything:
+The same formulas, without installing anything. Five free calculators, no account and
+nothing uploaded:
 
 - [ROAS break-even calculator](https://hmadae.github.io/tools/roas-breakeven-calculator.html) — contribution margin to break-even ROAS and max CPA
 - [Ad test budget calculator](https://hmadae.github.io/tools/ad-test-budget-calculator.html) — sample size, test duration and budget for a creative or landing-page test
-- [Ad account audit](https://hmadae.github.io/tools/ad-account-audit.html) — a checklist pass over structure, tracking and bidding before you trust any of the numbers above
+- [Ad account audit](https://hmadae.github.io/tools/ad-account-audit.html) — paste an Ads Manager or Google Ads export, get cost per order and ROAS per ad against your own break-even, with a cut / keep / scale call
 - [Discount, bundle & LTV:CAC calculator](https://hmadae.github.io/tools/discount-bundle-ltv-calculator.html) — what a discount, a 2- or 3-unit bundle and a repeat customer leave: the break-even ROAS a promotion demands, the deepest extra bundle discount your shipping can carry, and LTV:CAC with payback in months
+- [Creative fatigue & frequency calculator](https://hmadae.github.io/tools/creative-fatigue-calculator.html) — the rate frequency climbs, a fatigue score, what the decay costs a day and the day to rotate the creative
 
-All four calculators and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All five calculators and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+
+### If you would rather fill in cells than call functions
+
+The same arithmetic is also sold as working Excel files, for the people on the team who
+do not open a terminal. They are optional — this library stays MIT and free to copy:
+
+| Workbook | What it holds | Price |
+| --- | --- | --- |
+| [Ad Math & Audit Starter Pack](https://bgbg6.gumroad.com/l/ad-math-audit-starter-pack) | Unit-economics and ROAS tracker, ad test sample-size planner, 12-block store audit scorecard — two live-formula workbooks and a 10-page PDF | $12 (~$6 with code `PH50` until 22 December 2026) |
+| [Meta Ads Creative Testing Kit](https://bgbg6.gumroad.com/l/meta-ads-creative-testing-kit) | 44-page playbook, 60 hooks, a 28-day test calendar, a variant tracker and a decision log | $29 (~$14.50 with `PH50`) |
+| [The E-Commerce Growth Bundle](https://bgbg6.gumroad.com/l/ecommerce-growth-bundle) | The product-page, Meta ads and micro-influencer kits in one ZIP, 27 files | $79 instead of $147 (~$39.50 with `PH50`) |
+
+Every purchase is a one-time download with a 30-day refund; nothing connects to your
+store or ad account. The formulas in the workbooks are the ones in this repository.
 
 When the inputs have to come from the platforms rather than from your own books,
 these collect them (pay per result, no subscription):
@@ -161,6 +193,9 @@ these collect them (pay per result, no subscription):
 cd python && python3 -m pytest -q     # 43 tests
 node --test                           # 22 tests (Node 18+)
 ```
+
+65 tests in total, and both suites run from a fresh clone with nothing installed beyond
+Python 3.9+ and Node 18+.
 
 Both suites are the specification: they check known values, the direction of every
 lever (more power needs more traffic, a larger effect needs less) and that invalid
