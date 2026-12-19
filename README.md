@@ -162,6 +162,12 @@ nothing uploaded:
 
 All five calculators and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
+The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
+a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
+alerts, 90/150-second unanswered warnings, self-diagnosis for 42 platform errors and 15
+support templates with re-entry briefs. It runs entirely on your machine — no server, no API,
+no account.
+
 ### If you would rather fill in cells than call functions
 
 The same arithmetic is also sold as working Excel files, for the people on the team who
@@ -169,6 +175,7 @@ do not open a terminal. They are optional — this library stays MIT and free to
 
 | Workbook | What it holds | Price |
 | --- | --- | --- |
+| [2026 E-commerce Ad Math & Break-Even Cheatsheet](https://bgbg6.gumroad.com/l/ad-math-cheatsheet) | One A4 page of the six formulas, plus a three-tab mini Excel that holds your own inputs — the free start before the workbooks below | $0+ |
 | [Ad Math & Audit Starter Pack](https://bgbg6.gumroad.com/l/ad-math-audit-starter-pack) | Unit-economics and ROAS tracker, ad test sample-size planner, 12-block store audit scorecard — two live-formula workbooks and a 10-page PDF | $12 (~$6 with code `PH50` until 22 December 2026) |
 | [Meta Ads Creative Testing Kit](https://bgbg6.gumroad.com/l/meta-ads-creative-testing-kit) | 44-page playbook, 60 hooks, a 28-day test calendar, a variant tracker and a decision log | $29 (~$14.50 with `PH50`) |
 | [The E-Commerce Growth Bundle](https://bgbg6.gumroad.com/l/ecommerce-growth-bundle) | The product-page, Meta ads and micro-influencer kits in one ZIP, 27 files | $79 instead of $147 (~$39.50 with `PH50`) |
