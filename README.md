@@ -160,13 +160,18 @@ nothing uploaded:
 - [Discount, bundle & LTV:CAC calculator](https://hmadae.github.io/tools/discount-bundle-ltv-calculator.html) — what a discount, a 2- or 3-unit bundle and a repeat customer leave: the break-even ROAS a promotion demands, the deepest extra bundle discount your shipping can carry, and LTV:CAC with payback in months
 - [Creative fatigue & frequency calculator](https://hmadae.github.io/tools/creative-fatigue-calculator.html) — the rate frequency climbs, a fatigue score, what the decay costs a day and the day to rotate the creative
 
-All five calculators and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+A sixth free tool covers the question those numbers cannot — what to send Meta, Google,
+TikTok, Amazon or Shopify support when a chat closes before the fix lands:
+
+- [Support escalation brief builder](https://hmadae.github.io/tools/support-escalation-brief.html) — pick the platform and the issue, paste the error banner and tick what you have already tried; get a situation summary, an evidence checklist and an English and Korean escalation message in about ten seconds, ready to paste into chat or email
+
+All six tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
 alerts, 90/150-second unanswered warnings, self-diagnosis for 42 platform errors and 15
 support templates with re-entry briefs. It runs entirely on your machine — no server, no API,
-no account.
+no account. The free brief builder above is the web version of its support briefs.
 
 ### If you would rather fill in cells than call functions
 
