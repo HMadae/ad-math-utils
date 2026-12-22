@@ -181,9 +181,9 @@ do not open a terminal. They are optional — this library stays MIT and free to
 | Workbook | What it holds | Price |
 | --- | --- | --- |
 | [2026 E-commerce Ad Math & Break-Even Cheatsheet](https://bgbg6.gumroad.com/l/ad-math-cheatsheet) | One A4 page of the six formulas, plus a three-tab mini Excel that holds your own inputs — the free start before the workbooks below | $0+ |
-| [Ad Math & Audit Starter Pack](https://bgbg6.gumroad.com/l/ad-math-audit-starter-pack) | Unit-economics and ROAS tracker, ad test sample-size planner, 12-block store audit scorecard — two live-formula workbooks and a 10-page PDF | $12 (~$6 with code `PH50` until 22 December 2026) |
-| [Meta Ads Creative Testing Kit](https://bgbg6.gumroad.com/l/meta-ads-creative-testing-kit) | 44-page playbook, 60 hooks, a 28-day test calendar, a variant tracker and a decision log | $29 (~$14.50 with `PH50`) |
-| [The E-Commerce Growth Bundle](https://bgbg6.gumroad.com/l/ecommerce-growth-bundle) | The product-page, Meta ads and micro-influencer kits in one ZIP, 27 files | $79 instead of $147 (~$39.50 with `PH50`) |
+| [Ad Math & Audit Starter Pack](https://bgbg6.gumroad.com/l/ad-math-audit-starter-pack) | Unit-economics and ROAS tracker, ad test sample-size planner, 12-block store audit scorecard — two live-formula workbooks and a 10-page PDF | $12 |
+| [Meta Ads Creative Testing Kit](https://bgbg6.gumroad.com/l/meta-ads-creative-testing-kit) | 44-page playbook, 60 hooks, a 28-day test calendar, a variant tracker and a decision log | $29 |
+| [The E-Commerce Growth Bundle](https://bgbg6.gumroad.com/l/ecommerce-growth-bundle) | The product-page, Meta ads and micro-influencer kits in one ZIP, 27 files | $79 instead of $147 |
 
 Every purchase is a one-time download with a 30-day refund; nothing connects to your
 store or ad account. The formulas in the workbooks are the ones in this repository.
