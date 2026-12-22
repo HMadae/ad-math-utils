@@ -151,21 +151,27 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Five free calculators, no account and
+The same formulas, without installing anything. Fourteen free tools, no account and
 nothing uploaded:
 
-- [ROAS break-even calculator](https://hmadae.github.io/tools/roas-breakeven-calculator.html) — contribution margin to break-even ROAS and max CPA
-- [Ad test budget calculator](https://hmadae.github.io/tools/ad-test-budget-calculator.html) — sample size, test duration and budget for a creative or landing-page test
-- [Ad account audit](https://hmadae.github.io/tools/ad-account-audit.html) — paste an Ads Manager or Google Ads export, get cost per order and ROAS per ad against your own break-even, with a cut / keep / scale call
-- [Discount, bundle & LTV:CAC calculator](https://hmadae.github.io/tools/discount-bundle-ltv-calculator.html) — what a discount, a 2- or 3-unit bundle and a repeat customer leave: the break-even ROAS a promotion demands, the deepest extra bundle discount your shipping can carry, and LTV:CAC with payback in months
-- [Creative fatigue & frequency calculator](https://hmadae.github.io/tools/creative-fatigue-calculator.html) — the rate frequency climbs, a fatigue score, what the decay costs a day and the day to rotate the creative
+| Free tool | What it answers |
+| --- | --- |
+| [ROAS & break-even calculator](https://hmadae.github.io/tools/roas-breakeven-calculator.html) | Order value, product cost, fees, shipping and return rate become contribution margin, break-even ROAS and break-even CPA. Add a profit target and a monthly budget for the ROAS, orders and profit that budget has to deliver. |
+| [Ad test budget calculator](https://hmadae.github.io/tools/ad-test-budget-calculator.html) | Sample size, test duration and budget for a creative or landing-page test, and the smallest lift your monthly spend can detect. |
+| [Ad account audit](https://hmadae.github.io/tools/ad-account-audit.html) | Paste an Ads Manager or Google Ads export: cost per order and ROAS per ad against your own break-even, a cut / keep / scale verdict with the reason, and the wasted spend at the bottom. |
+| [Discount, bundle & LTV:CAC calculator](https://hmadae.github.io/tools/discount-bundle-ltv-calculator.html) | The break-even ROAS a discount, a 2- or 3-unit bundle or a repeat customer demands, the deepest extra bundle discount your shipping can carry, and LTV:CAC with payback in months. |
+| [Creative fatigue & frequency calculator](https://hmadae.github.io/tools/creative-fatigue-calculator.html) | The rate frequency climbs, a Healthy / Watch / Rotate Now verdict, what the decay costs a day and the day to rotate the creative. |
+| [Support escalation brief builder](https://hmadae.github.io/tools/support-escalation-brief.html) | For Meta, Google, TikTok, Amazon or Shopify support chats: a situation summary, an evidence checklist and an English and Korean escalation message, ready to paste. |
+| [Ad UTM & creative naming builder](https://hmadae.github.io/tools/ad-utm-naming-builder.html) | Campaign, ad set and ad names from one taxonomy, every hook × format × audience variation as a UTM URL, Meta and Google CSV downloads and a GA4 channel check. |
+| [Subscription spend & runway calculator](https://hmadae.github.io/tools/subscription-runway-calculator.html) | Monthly and yearly subscription total, share of income, cash runway in months, −30% / −50% stress tests and a cancellation order. |
+| [Landing page CRO checker](https://hmadae.github.io/tools/landing-page-cro-checker.html) | 18 checks in four categories become a CRO score, the monthly leaked revenue, the target CVR and CPA, and the top three P0 fixes. |
+| [Attribution discrepancy checker](https://hmadae.github.io/tools/attribution-discrepancy-checker.html) | Meta or TikTok Ads Manager, GA4 and the Shopify backend side by side: the gap split into view-through, cookie loss, UTM / Direct and returns in dollars, with the true blended MER and the safe ROAS line. |
+| [UGC & influencer seeding ROI calculator](https://hmadae.github.io/tools/influencer-seeding-roi-calculator.html) | Effective seeding CPA, seeding MER, contribution profit, break-even CVR and post rate, and cash outlay against inventory cost. |
+| [Creative hook & thumbstop rate analyzer](https://hmadae.github.io/tools/creative-hook-thumbstop-analyzer.html) | Thumbstop Rate, Hold Rate, Hook→click and Click→order against Meta Feed, Meta Reels and TikTok lines, the leaking gate and the week's test priority. |
+| [Meta Ads CPA spike & funnel diagnoser](https://hmadae.github.io/tools/cpa-spike-diagnoser.html) | Split a CPA change across CPM, CTR, LPV rate and CVR in dollars, with a waterfall, a ROAS bridge and Fix #1. |
+| [Meta Ads scaling & budget pacing calculator](https://hmadae.github.io/tools/meta-ads-scaling-pacing-calculator.html) | The 20% step ladder over 30 days: the learning-phase re-entry risk of a step above 20%, the daily budget ceiling at your target CPA, the monthly revenue and contribution there, four step-size policies and a month-to-date pacing check. |
 
-A sixth free tool covers the question those numbers cannot — what to send Meta, Google,
-TikTok, Amazon or Shopify support when a chat closes before the fix lands:
-
-- [Support escalation brief builder](https://hmadae.github.io/tools/support-escalation-brief.html) — pick the platform and the issue, paste the error banner and tick what you have already tried; get a situation summary, an evidence checklist and an English and Korean escalation message in about ten seconds, ready to paste into chat or email
-
-All six tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All fourteen tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
@@ -175,15 +181,25 @@ no account. The free brief builder above is the web version of its support brief
 
 ### If you would rather fill in cells than call functions
 
-The same arithmetic is also sold as working Excel files, for the people on the team who
-do not open a terminal. They are optional — this library stays MIT and free to copy:
+The same arithmetic is also sold as working Excel and Google Sheets files, for the people on
+the team who do not open a terminal. They are optional — this library stays MIT and free to
+copy:
 
-| Workbook | What it holds | Price |
+| Product | What it holds | Price |
 | --- | --- | --- |
-| [2026 E-commerce Ad Math & Break-Even Cheatsheet](https://bgbg6.gumroad.com/l/ad-math-cheatsheet) | One A4 page of the six formulas, plus a three-tab mini Excel that holds your own inputs — the free start before the workbooks below | $0+ |
-| [Ad Math & Audit Starter Pack](https://bgbg6.gumroad.com/l/ad-math-audit-starter-pack) | Unit-economics and ROAS tracker, ad test sample-size planner, 12-block store audit scorecard — two live-formula workbooks and a 10-page PDF | $12 |
-| [Meta Ads Creative Testing Kit](https://bgbg6.gumroad.com/l/meta-ads-creative-testing-kit) | 44-page playbook, 60 hooks, a 28-day test calendar, a variant tracker and a decision log | $29 |
-| [The E-Commerce Growth Bundle](https://bgbg6.gumroad.com/l/ecommerce-growth-bundle) | The product-page, Meta ads and micro-influencer kits in one ZIP, 27 files | $79 instead of $147 |
+| [2026 E-commerce Ad Math Cheatsheet](https://bgbg6.gumroad.com/l/ad-math-cheatsheet) | One A4 page of the six formulas, plus a three-tab mini Excel that holds your own inputs — the free start before the workbooks below | $0+ |
+| [Ad Math & Audit Starter Pack](https://hmadae.github.io/products/ad-math-audit-starter-pack.html) | Excel unit-economics and ROAS tracker, ad test sample-size planner and a 10-page 12-block store audit scorecard | $12 |
+| [Ad Profit OS](https://hmadae.github.io/products/ad-profit-os.html) | 12-tab profit dashboard for Meta, Google Ads and TikTok: break-even ROAS from six numbers, SCALE / KEEP / CUT on every campaign, a fatigue date, a test planner and an 8:00 email digest | $29 Solo / $49 Agency |
+| [Creative Test Autopilot](https://hmadae.github.io/products/creative-test-autopilot.html) | 10-tab workbook and Apps Script that judge every Meta creative KILL / KEEP / SCALE / NEED_DATA, with a fatigue swap date, a UGC brief generator and a Monday digest — the 54-page Creative Testing Kit included | $29 |
+| [Shopify & Meta LP CRO Kit](https://hmadae.github.io/products/shopify-meta-lp-cro-kit.html) | 11-tab workbook: a 36-check product page score out of 100, the monthly revenue at stake at each funnel step, a 16-test A/B backlog ranked by ICE + PXL, six copy blocks and a Google Doc audit | $29 Solo / $49 Agency |
+| [UGC & Influencer Seeding OS](https://hmadae.github.io/products/ugc-influencer-seeding-os.html) | 11-tab workbook: 60-creator pipeline, shipment and cost ledger, usage-rights tracker, affiliate attribution, whitelisting ROAS with SCALE / ITERATE / CUT, a creator scorecard and a 13-week dashboard | $29 Solo / $49 Agency |
+| [Ad Account Audit Report Kit](https://hmadae.github.io/products/ad-account-audit-report-kit.html) | 12-tab workbook: a 36-check Meta + Google account score out of 100, monthly wasted budget by driver and campaign, cut / keep / scale on every ad, an 18-action 90-day roadmap and a formatted Google Doc report | $39 Solo / $69 Agency |
+| [Competitor Ad Teardown Kit](https://hmadae.github.io/products/competitor-ad-teardown-kit.html) | 11-tab workbook and Apps Script that pull three competitors' Meta ads, Google creatives, Shopify products and YouTube videos through five Apify actors — tagged by hook, angle, offer and funnel stage, with a gap map and a swipe list | $39 |
+| [White-Label Client Report Kit](https://hmadae.github.io/products/white-label-client-report-kit.html) | 12-tab Sheets hub: Meta, Google and Shopify exports become a 3-page white-label Looker Studio report on the free Sheets connector, with a 5-bullet client email draft | $39 |
+| [Ad Profit Suite](https://hmadae.github.io/products/ad-profit-suite.html) | All four kits in one loop — Competitor Ad Teardown Kit → Creative Test Autopilot → Ad Profit OS → White-Label Client Report Kit: 36 kit files and a 5-page Suite guide | $89 Solo / $109 Agency |
+
+The four kits in the Suite come to $136 Solo or $156 Agency bought separately, so the
+Suite saves $47 either way.
 
 Every purchase is a one-time download with a 30-day refund; nothing connects to your
 store or ad account. The formulas in the workbooks are the ones in this repository.
