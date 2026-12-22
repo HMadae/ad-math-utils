@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Fourteen free tools, no account and
+The same formulas, without installing anything. Fifteen free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -170,8 +170,9 @@ nothing uploaded:
 | [Creative hook & thumbstop rate analyzer](https://hmadae.github.io/tools/creative-hook-thumbstop-analyzer.html) | Thumbstop Rate, Hold Rate, Hook→click and Click→order against Meta Feed, Meta Reels and TikTok lines, the leaking gate and the week's test priority. |
 | [Meta Ads CPA spike & funnel diagnoser](https://hmadae.github.io/tools/cpa-spike-diagnoser.html) | Split a CPA change across CPM, CTR, LPV rate and CVR in dollars, with a waterfall, a ROAS bridge and Fix #1. |
 | [Meta Ads scaling & budget pacing calculator](https://hmadae.github.io/tools/meta-ads-scaling-pacing-calculator.html) | The 20% step ladder over 30 days: the learning-phase re-entry risk of a step above 20%, the daily budget ceiling at your target CPA, the monthly revenue and contribution there, four step-size policies and a month-to-date pacing check. |
+| [Creative win-rate & hit-rate planner](https://hmadae.github.io/tools/creative-win-rate-hit-rate-planner.html) | Creatives tested, wins and hits become your win rate and hit rate with a 95% Wilson range, the chance of at least one hit this month, the hits a month a live pool needs to stand still, the cost per hit and the break-even hit rate. |
 
-All fourteen tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All fifteen tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
