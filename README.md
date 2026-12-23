@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Seventeen free tools, no account and
+The same formulas, without installing anything. Eighteen free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -173,8 +173,9 @@ nothing uploaded:
 | [Creative win-rate & hit-rate planner](https://hmadae.github.io/tools/creative-win-rate-hit-rate-planner.html) | Creatives tested, wins and hits become your win rate and hit rate with a 95% Wilson range, the chance of at least one hit this month, the hits a month a live pool needs to stand still, the cost per hit and the break-even hit rate. |
 | [Incremental lift & holdout test calculator](https://hmadae.github.io/tools/incremental-lift-holdout-calculator.html) | Test group vs holdout becomes the relative lift with a 95% confidence range, incremental orders and revenue, iROAS against break-even iROAS, incremental profit, the detectable lift and the days it needs. |
 | [Email/SMS retention & LTV payback calculator](https://hmadae.github.io/tools/retention-ltv-payback-calculator.html) | Monthly new customers, AOV, gross margin, churn, order frequency, CAC and flow share become gross-margin LTV, LTV:CAC, the max CAC, CAC payback in months, the 90-day and 12-month cohort P&L, the churn-cut upside and the monthly revenue at risk on the list. |
+| [Competitor ad gap map & weighted share calculator](https://hmadae.github.io/tools/competitor-ad-gap-calculator.html) | The active ads and weighted days (ads × days live) three competitors hold in seven angle lanes become weighted share, lane whitespace, a gap map of open proven lanes and the lane to brief first. |
 
-All seventeen tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All eighteen tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
