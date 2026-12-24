@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Twenty-four free tools, no account and
+The same formulas, without installing anything. Twenty-five free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -180,8 +180,9 @@ nothing uploaded:
 | [Return rate, refund cost & exchange recovery calculator](https://hmadae.github.io/tools/return-rate-refund-calculator.html) | Monthly orders, AOV, margin, return rate, exchange share, cost per return, restock rate and ad spend become the cost per return, the returns drag on product margin, break-even ROAS after returns, the value of one point of return rate or exchange share, five gates and Fix #1. |
 | [Brand vs non-brand paid search cannibalization & incrementality calculator](https://hmadae.github.io/tools/brand-search-cannibalization-calculator.html) | Monthly search budget, brand share, brand and non-brand CPCs and conversion rates, AOV, margin and the organic overlap become brand incremental ROAS against the 1 ÷ margin floor, the break-even overlap, truly incremental ROAS, the overstated contribution, the gain or loss of a shift to non-brand, five gates and Fix #1. |
 | [Payment fee, chargeback & payment-rail cost calculator](https://hmadae.github.io/tools/payment-fee-chargeback-calculator.html) | Monthly orders, AOV, margin, the fee % and fixed fee, the chargeback rate and fee, the win rate and a cheaper rail become the effective take rate, processing fees, chargeback cost, the payment drag on product margin, break-even ROAS after payment costs, the break-even AOV, five gates and Fix #1. |
+| [Inventory reorder point, cash cycle & ad budget cap calculator](https://hmadae.github.io/tools/inventory-cash-cycle-calculator.html) | Monthly orders, AOV, COGS %, units on hand, lead time, safety stock, supplier terms, payout delay, ad spend and a planned ad increase become days of cover, the reorder point, the cash conversion cycle, working capital, the self-funded ad budget cap and growth MER floor, five gates and Fix #1. |
 
-All twenty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All twenty-five tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
