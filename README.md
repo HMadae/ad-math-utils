@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Twenty-two free tools, no account and
+The same formulas, without installing anything. Twenty-three free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -178,8 +178,9 @@ nothing uploaded:
 | [Ad spend allocation & channel mix optimizer](https://hmadae.github.io/tools/ad-spend-allocation-optimizer.html) | A monthly budget across Meta, Google and TikTok — with each channel's spend, CPA and saturation exponent k — becomes the optimizer's split by equal marginal CPA, blended CPA, orders, contribution profit, the profit ceiling, three comparison policies, five gates and Fix #1. |
 | [Free shipping threshold & AOV lift calculator](https://hmadae.github.io/tools/free-shipping-threshold-calculator.html) | A store's AOV, gross margin, shipping cost and fee, paid-order share and the threshold tested become the break-even threshold (paid AOV + fee ÷ margin), the gap a crossing order needs, the AOV and contribution lift, the contribution per order ladder, five gates and Fix #1. |
 | [Return rate, refund cost & exchange recovery calculator](https://hmadae.github.io/tools/return-rate-refund-calculator.html) | Monthly orders, AOV, margin, return rate, exchange share, cost per return, restock rate and ad spend become the cost per return, the returns drag on product margin, break-even ROAS after returns, the value of one point of return rate or exchange share, five gates and Fix #1. |
+| [Brand vs non-brand paid search cannibalization & incrementality calculator](https://hmadae.github.io/tools/brand-search-cannibalization-calculator.html) | Monthly search budget, brand share, brand and non-brand CPCs and conversion rates, AOV, margin and the organic overlap become brand incremental ROAS against the 1 ÷ margin floor, the break-even overlap, truly incremental ROAS, the overstated contribution, the gain or loss of a shift to non-brand, five gates and Fix #1. |
 
-All twenty-two tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All twenty-three tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
