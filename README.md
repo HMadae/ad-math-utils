@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Twenty-six free tools, no account and
+The same formulas, without installing anything. Twenty-seven free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -182,8 +182,9 @@ nothing uploaded:
 | [Payment fee, chargeback & payment-rail cost calculator](https://hmadae.github.io/tools/payment-fee-chargeback-calculator.html) | Monthly orders, AOV, margin, the fee % and fixed fee, the chargeback rate and fee, the win rate and a cheaper rail become the effective take rate, processing fees, chargeback cost, the payment drag on product margin, break-even ROAS after payment costs, the break-even AOV, five gates and Fix #1. |
 | [Inventory reorder point, cash cycle & ad budget cap calculator](https://hmadae.github.io/tools/inventory-cash-cycle-calculator.html) | Monthly orders, AOV, COGS %, units on hand, lead time, safety stock, supplier terms, payout delay, ad spend and a planned ad increase become days of cover, the reorder point, the cash conversion cycle, working capital, the self-funded ad budget cap and growth MER floor, five gates and Fix #1. |
 | [Affiliate commission, code discount & CAC calculator](https://hmadae.github.io/tools/affiliate-commission-margin-calculator.html) | Affiliate-tracked orders, AOV, COGS %, commission %, code discount %, platform fee %, return rate, new-customer share, paid CAC and a fixed program cost become the effective take, program cost as a share of gross profit, incremental CAC against paid media, the commission ceilings, five gates and Fix #1. |
+| [Wholesale net-terms, early-pay discount & factoring calculator](https://hmadae.github.io/tools/wholesale-net-terms-factoring-calculator.html) | Wholesale orders, AOV, COGS %, net terms, early-pay discount and window, take-up, factoring fee and advance, retailer deductions and cost of capital become the cost of waiting, the annualized discount and factor rates, the break-even fee, the three routes, five gates and Fix #1. |
 
-All twenty-six tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All twenty-seven tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
