@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Thirty free tools, no account and
+The same formulas, without installing anything. Thirty-one free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -186,8 +186,9 @@ nothing uploaded:
 | [Failed payment recovery, dunning & involuntary churn calculator](https://hmadae.github.io/tools/failed-payment-recovery-dunning-calculator.html) | Subscribers, monthly price, margin, failure rate, recovery, grace days, message and tool cost, incentive, lifetime and winback become the failed MRR, the dunning cost, the net kept a month, the break-even recovery, five gates and Fix #1. |
 | [Referral program, reward cost & referred-customer CAC calculator](https://hmadae.github.io/tools/referral-program-cac-calculator.html) | New customers, order value, margin, referral share, friend and advocate rewards, redeemed share, repeat orders, organic share, paid CAC and app fee become the referred customers, the program cost, the referral CAC against paid, the break-even reward, five gates and Fix #1. |
 | [Amazon FBA fee, referral, storage & PPC TACoS margin calculator](https://hmadae.github.io/tools/amazon-fba-fee-tacos-margin-calculator.html) | Selling price, landed cost, referral fee, FBA fulfillment fee, storage, units sold a month, return rate, return handling, restocked share, ad share, PPC spend and fixed costs become Amazon fees and the fee load, contribution before ads, the unit margin, TACoS and ACoS against break-even, the TACoS ceiling, break-even levers, five gates and Fix #1. |
+| [Google Ads search waste, negative-keyword savings & blended CPA calculator](https://hmadae.github.io/tools/google-ads-search-waste-negative-keyword-calculator.html) | Monthly search spend, CPC, conversion rate, AOV, margin, the Broad & Phrase share of spend, the zero-value share within Broad & Phrase and Exact, the blockable share, the reallocation share, the hours and the hourly cost become zero-value spend, the waste share, the blended and clean CPA, break-even CPA and CPC, the negative-keyword savings, the CPA after the fix, seven break-even levers, five gates and Fix #1. |
 
-All thirty tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All thirty-one tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
