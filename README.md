@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Twenty-eight free tools, no account and
+The same formulas, without installing anything. Twenty-nine free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -184,8 +184,9 @@ nothing uploaded:
 | [Affiliate commission, code discount & CAC calculator](https://hmadae.github.io/tools/affiliate-commission-margin-calculator.html) | Affiliate-tracked orders, AOV, COGS %, commission %, code discount %, platform fee %, return rate, new-customer share, paid CAC and a fixed program cost become the effective take, program cost as a share of gross profit, incremental CAC against paid media, the commission ceilings, five gates and Fix #1. |
 | [Wholesale net-terms, early-pay discount & factoring calculator](https://hmadae.github.io/tools/wholesale-net-terms-factoring-calculator.html) | Wholesale orders, AOV, COGS %, net terms, early-pay discount and window, take-up, factoring fee and advance, retailer deductions and cost of capital become the cost of waiting, the annualized discount and factor rates, the break-even fee, the three routes, five gates and Fix #1. |
 | [Failed payment recovery, dunning & involuntary churn calculator](https://hmadae.github.io/tools/failed-payment-recovery-dunning-calculator.html) | Subscribers, monthly price, margin, failure rate, recovery, grace days, message and tool cost, incentive, lifetime and winback become the failed MRR, the dunning cost, the net kept a month, the break-even recovery, five gates and Fix #1. |
+| [Referral program, reward cost & referred-customer CAC calculator](https://hmadae.github.io/tools/referral-program-cac-calculator.html) | New customers, order value, margin, referral share, friend and advocate rewards, redeemed share, repeat orders, organic share, paid CAC and app fee become the referred customers, the program cost, the referral CAC against paid, the break-even reward, five gates and Fix #1. |
 
-All twenty-eight tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All twenty-nine tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
