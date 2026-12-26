@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Thirty-five free tools, no account and
+The same formulas, without installing anything. Thirty-six free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -191,8 +191,9 @@ nothing uploaded:
 | [Crowdfunding & pre-order fulfilment, split-shipment & cash-flow margin calculator](https://hmadae.github.io/tools/crowdfunding-preorder-fulfilment-cash-flow-calculator.html) | Backers at close, average pledge, late pre-orders, platform fee, payment processing, landed product cost, one-time tooling, wave-1 shipping, split share, wave-2 shipping, refunds and the production deposit become contribution, margin, the cash timeline, cash at close, cash to delivery, eight levers, five gates and Fix #1. |
 | [Wholesale line-sheet, distributor margin & MSRP stack calculator](https://hmadae.github.io/tools/wholesale-linesheet-distributor-margin-msrp-calculator.html) | Landed cost, wholesale price, retailer margin, distributor margin, promo and markdown funding, returns allowance, opening-order discount, MOQ, opening order, stockists, reorders and reorder units become the MSRP, net realized wholesale, wholesale margin, the MSRP multiple, opening-order and annual program profit, eight levers, five gates and Fix #1. |
 | [Packaging, DIM weight & freight cube utilization calculator](https://hmadae.github.io/tools/packaging-dim-weight-freight-cube-calculator.html) | Product cost, selling price, packed product volume, carton length, width and height, actual weight, DIM divisor (139, 166 or 5000), carton and dunnage cost, freight rate, zone surcharge and orders a month become the DIM weight, billable weight, cube fill, landed cost and contribution margin, the carton height ladder, pallet and container cube fill, nine levers, five gates and Fix #1. |
+| [Webinar, live-shopping & product-drop funnel economics calculator](https://hmadae.github.io/tools/webinar-live-shopping-product-drop-funnel-calculator.html) | Registrations per event, cost per registration, show-up rate, peak retention, evergreen conversion, live urgency spike, list price, live-only discount, fulfilment and payment per order, replay conversion, host and production cost and events a month become live attendees, live and replay buyers, offer revenue, the discount given away, launch cost share, contribution margin, the discount ladder, ten levers, five gates and Fix #1. |
 
-All thirty-five tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All thirty-six tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
