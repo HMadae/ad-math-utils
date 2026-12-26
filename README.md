@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Thirty-three free tools, no account and
+The same formulas, without installing anything. Thirty-four free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -189,8 +189,9 @@ nothing uploaded:
 | [Google Ads search waste, negative-keyword savings & blended CPA calculator](https://hmadae.github.io/tools/google-ads-search-waste-negative-keyword-calculator.html) | Monthly search spend, CPC, conversion rate, AOV, margin, the Broad & Phrase share of spend, the zero-value share within Broad & Phrase and Exact, the blockable share, the reallocation share, the hours and the hourly cost become zero-value spend, the waste share, the blended and clean CPA, break-even CPA and CPC, the negative-keyword savings, the CPA after the fix, seven break-even levers, five gates and Fix #1. |
 | [Email & SMS send-cadence, unsubscribe decay & list-fatigue calculator](https://hmadae.github.io/tools/email-sms-send-cadence-fatigue-calculator.html) | Active subscribers, sends a week, joins, revenue per recipient on the first send, the share each extra send keeps, the incremental share, the first-send unsubscribe rate, unsubscribe growth, subscriber value, send cost, production hours and hourly rate become revenue per recipient, the weekly unsubscribe rate, unsubscriber value, net contribution, the net of the last send, the break-even cadence, list half-life, five gates and Fix #1. |
 | [Crowdfunding & pre-order fulfilment, split-shipment & cash-flow margin calculator](https://hmadae.github.io/tools/crowdfunding-preorder-fulfilment-cash-flow-calculator.html) | Backers at close, average pledge, late pre-orders, platform fee, payment processing, landed product cost, one-time tooling, wave-1 shipping, split share, wave-2 shipping, refunds and the production deposit become contribution, margin, the cash timeline, cash at close, cash to delivery, eight levers, five gates and Fix #1. |
+| [Wholesale line-sheet, distributor margin & MSRP stack calculator](https://hmadae.github.io/tools/wholesale-linesheet-distributor-margin-msrp-calculator.html) | Landed cost, wholesale price, retailer margin, distributor margin, promo and markdown funding, returns allowance, opening-order discount, MOQ, opening order, stockists, reorders and reorder units become the MSRP, net realized wholesale, wholesale margin, the MSRP multiple, opening-order and annual program profit, eight levers, five gates and Fix #1. |
 
-All thirty-three tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All thirty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
