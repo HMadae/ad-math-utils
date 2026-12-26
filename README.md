@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Thirty-eight free tools, no account and
+The same formulas, without installing anything. Thirty-nine free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -194,8 +194,9 @@ nothing uploaded:
 | [Webinar, live-shopping & product-drop funnel economics calculator](https://hmadae.github.io/tools/webinar-live-shopping-product-drop-funnel-calculator.html) | Registrations per event, cost per registration, show-up rate, peak retention, evergreen conversion, live urgency spike, list price, live-only discount, fulfilment and payment per order, replay conversion, host and production cost and events a month become live attendees, live and replay buyers, offer revenue, the discount given away, launch cost share, contribution margin, the discount ladder, ten levers, five gates and Fix #1. |
 | [Podcast & YouTube sponsorship CPM & brand-deal ROI calculator](https://hmadae.github.io/tools/podcast-youtube-sponsorship-cpm-brand-deal-calculator.html) | Views or downloads per episode, episodes in the deal, quoted CPM, flat fee per episode, agency fee, promo-code redemptions per 1,000 viewers, host-read conversion lift, promo-code discount, AOV, product cost and fulfilment per order, 12-month orders a buyer and deals a year become the effective CPM, orders, net revenue, total media cost, media cost share, CPA, ROAS, contribution margin, the promo-code ladder, ten levers, five gates and Fix #1. |
 | [Pop-up shop & trade-show booth ROI calculator](https://hmadae.github.io/tools/pop-up-shop-trade-show-booth-roi-calculator.html) | Booth or space fee, travel, hotel and freight, staffing, samples, swag and booth build, visitors passing the booth, stop rate, close rate, on-site AOV, product cost and fulfilment %, lead capture rate, post-event lead value and events a year become the cost per visitor, on-site orders, on-site revenue, lead value, contribution margin, the close-rate ladder, ten levers, five gates and Fix #1. |
+| [Print-on-demand apparel size-curve, return & overstock liquidation margin calculator](https://hmadae.github.io/tools/pod-apparel-size-curve-returns-liquidation-calculator.html) | Batch units, blank and print cost, retail price, core-size share (S–XL), core and tail sell-through, return rate, restock rate, return processing, liquidation recovery, drop and ad spend and drops a year become net units sold, net sell-through, net revenue, dead stock, liquidation recovery, contribution margin, the size-curve ladder, ten levers, five gates and Fix #1. |
 
-All thirty-eight tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All thirty-nine tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
