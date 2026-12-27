@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Forty-six free tools, no account and
+The same formulas, without installing anything. Forty-seven free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -202,8 +202,9 @@ nothing uploaded:
 | [Product sampling & trial-to-paid CAC payback calculator](https://hmadae.github.io/tools/product-sampling-trial-to-paid-cac-payback-calculator.html) | Samples shipped, claim rate, trial-to-paid rate, first-order AOV, gross margin, first-order incentive, 12-month repeat rate, repeat orders a repeat buyer, sample product cost, pack and print, postage and fulfilment and platform fee become claims, first paid customers, CAC, first-order contribution, repeat revenue, 12-month LTV, LTV:CAC, CAC payback, net 12-month contribution, the repeat ladder, ten levers, five gates and Fix #1 |
 | [Extended warranty plan attachment, claim rate & reserve calculator](https://hmadae.github.io/tools/extended-warranty-plan-attachment-claim-reserve-calculator.html) | Eligible units, attachment rate, plan price, provider fee, claim rate, claim cost, handling, spiff, cancellation rate, reserve %, reserve yield and hold months become plans, active plans, net premium, expected claims, loss ratio, net margin, reserve held, reserve coverage, interest on reserve, net contribution, the claim-rate ladder, ten levers, five gates and Fix #1 |
 | [Channel partner rebate, MDF & co-op fund ROI calculator](https://hmadae.github.io/tools/channel-partner-rebate-mdf-co-op-fund-roi-calculator.html) | Partner sales, gross margin, active partners, base volume rebate, accelerator share and extra rebate, deal-registration share and extra discount, MDF/co-op accrual rate, MDF claim rate, MDF revenue return per $1 claimed and program admin cost become rebates and discounts, MDF accrued, MDF claimed and MDF-funded revenue, MDF ROI, total channel revenue, program cost, net channel profit, channel net margin, the MDF claim-rate ladder, ten levers, five gates and Fix #1. |
+| [SaaS usage-based pricing: commit, overage, breakage & gross-margin calculator](https://hmadae.github.io/tools/saas-usage-commit-overage-breakage-margin-calculator.html) | Accounts, annual commit an account, commit discount, under-commit usage, over-commit share and usage, overage rate and cap, serving cost, CS cost an account, payment fees and fixed platform cost become committed list value, commit revenue, overage and waived overage, usage at list, commit utilization, price realization, gross billings, net revenue, gross profit, gross margin, fixed and CS cost, contribution, breakage revenue, the commit-utilization ladder, ten levers, five gates and Fix #1. |
 
-All forty-six tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All forty-seven tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
