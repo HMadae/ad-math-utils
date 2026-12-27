@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Forty-one free tools, no account and
+The same formulas, without installing anything. Forty-two free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -197,8 +197,9 @@ nothing uploaded:
 | [Print-on-demand apparel size-curve, return & overstock liquidation margin calculator](https://hmadae.github.io/tools/pod-apparel-size-curve-returns-liquidation-calculator.html) | Batch units, blank and print cost, retail price, core-size share (S–XL), core and tail sell-through, return rate, restock rate, return processing, liquidation recovery, drop and ad spend and drops a year become net units sold, net sell-through, net revenue, dead stock, liquidation recovery, contribution margin, the size-curve ladder, ten levers, five gates and Fix #1. |
 | [Customer-support cost per ticket, AI deflection & CSAT retention calculator](https://hmadae.github.io/tools/support-cost-per-ticket-ai-deflection-csat-calculator.html) | Monthly orders, contacts per 100 orders, handle time, loaded agent cost, AI deflection, platform fee, escalation rate and cost, human and AI CSAT, churn share and lost-customer margin become the all-human bill, support cost, cost per contact, saving, blended CSAT, churn at risk, net saving, the deflection ladder, ten levers, five gates and Fix #1. |
 | [Loyalty points liability, breakage & redemption margin calculator](https://hmadae.github.io/tools/loyalty-points-liability-breakage-redemption-margin-calculator.html) | Monthly orders, average order value, member share, points per $1, point value, redemption rate, points per redemption, redemption AOV lift, incremental share, gross margin, platform fee and months outstanding become points issued, breakage, redemption orders, attributed margin, net program margin, points liability, the redemption ladder, ten levers, five gates and Fix #1. |
+| [B2B SDR outbound economics & quota capacity calculator](https://hmadae.github.io/tools/b2b-sdr-outbound-economics-quota-capacity-calculator.html) | SDRs, cost per SDR, tooling, dials per day, selling days, connect rate, meeting rate, show rate, close rate, ACV, gross margin and quota per SDR become dials, held demos, deals, new ARR, quota attainment, cost per held demo, CAC, CAC payback, net outbound contribution, the dial ladder, ten levers, five gates and Fix #1. |
 
-All forty-one tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All forty-two tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
