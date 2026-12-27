@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Forty-four free tools, no account and
+The same formulas, without installing anything. Forty-five free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -200,8 +200,9 @@ nothing uploaded:
 | [B2B SDR outbound economics & quota capacity calculator](https://hmadae.github.io/tools/b2b-sdr-outbound-economics-quota-capacity-calculator.html) | SDRs, cost per SDR, tooling, dials per day, selling days, connect rate, meeting rate, show rate, close rate, ACV, gross margin and quota per SDR become dials, held demos, deals, new ARR, quota attainment, cost per held demo, CAC, CAC payback, net outbound contribution, the dial ladder, ten levers, five gates and Fix #1. |
 | [SMS & WhatsApp abandoned-cart recovery calculator](https://hmadae.github.io/tools/sms-whatsapp-abandoned-cart-recovery-calculator.html) | Abandoned carts, opt-in coverage, messages a cart, delivery rate, click rate, click-to-order rate, AOV, gross margin, SMS share, SMS cost, WhatsApp cost and platform cost become reachable carts, sends, delivered messages, clicks, recovered orders, recovery rate, cost per recovered order, message cost, margin ROAS, net recovery contribution, the message ladder, ten levers, five gates and Fix #1. |
 | [Product sampling & trial-to-paid CAC payback calculator](https://hmadae.github.io/tools/product-sampling-trial-to-paid-cac-payback-calculator.html) | Samples shipped, claim rate, trial-to-paid rate, first-order AOV, gross margin, first-order incentive, 12-month repeat rate, repeat orders a repeat buyer, sample product cost, pack and print, postage and fulfilment and platform fee become claims, first paid customers, CAC, first-order contribution, repeat revenue, 12-month LTV, LTV:CAC, CAC payback, net 12-month contribution, the repeat ladder, ten levers, five gates and Fix #1 |
+| [Extended warranty plan attachment, claim rate & reserve calculator](https://hmadae.github.io/tools/extended-warranty-plan-attachment-claim-reserve-calculator.html) | Eligible units, attachment rate, plan price, provider fee, claim rate, claim cost, handling, spiff, cancellation rate, reserve %, reserve yield and hold months become plans, active plans, net premium, expected claims, loss ratio, net margin, reserve held, reserve coverage, interest on reserve, net contribution, the claim-rate ladder, ten levers, five gates and Fix #1 |
 
-All forty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All forty-five tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
