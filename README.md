@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Forty-nine free tools, no account and
+The same formulas, without installing anything. Fifty free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -205,8 +205,9 @@ nothing uploaded:
 | [SaaS usage-based pricing: commit, overage, breakage & gross-margin calculator](https://hmadae.github.io/tools/saas-usage-commit-overage-breakage-margin-calculator.html) | Accounts, annual commit an account, commit discount, under-commit usage, over-commit share and usage, overage rate and cap, serving cost, CS cost an account, payment fees and fixed platform cost become committed list value, commit revenue, overage and waived overage, usage at list, commit utilization, price realization, gross billings, net revenue, gross profit, gross margin, fixed and CS cost, contribution, breakage revenue, the commit-utilization ladder, ten levers, five gates and Fix #1. |
 | [Direct-mail catalog & postcard drop ROI calculator](https://hmadae.github.io/tools/direct-mail-catalog-postcard-drop-roi-calculator.html) | Pieces mailed, deliverable rate, response rate, average order value, repeat revenue, product margin, print, postage and list cost a piece, fixed creative and setup cost, holdout-incremental share and payment fees become orders, 12-month revenue, mail cost, ROAS, incremental ROAS, gross margin, contribution, the response-rate ladder, ten levers, five gates and Fix #1. |
 | [Retail slotting-fee, shelf-velocity & payback calculator](https://hmadae.github.io/tools/retail-slotting-fee-shelf-velocity-payback-calculator.html) | Stores, SKUs, slotting fee a store-SKU, shelf velocity, month-1 ramp, shelf price, wholesale price, landed cost, trade promo, deductions, free-fill units and the fixed launch cost become year-1 units, gross wholesale, net revenue, gross profit, year-1 contribution, launch payback, unit margin, the shelf-velocity ladder, ten levers, five gates and Fix #1. |
+| [Third-party delivery commission, menu-markup & order-profit calculator](https://hmadae.github.io/tools/third-party-delivery-commission-menu-markup-profit-calculator.html) | Monthly orders, items an order, in-store item price, delivery-menu markup, marketplace commission, deals, sponsored placement, refunded orders, dispute fee, food cost, packaging and the program fee become the delivery ticket, delivery subtotal, net marketplace payout, monthly contribution, order contribution margin, the markup ladder, ten levers, five gates and Fix #1. |
 
-All forty-nine tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All fifty tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
