@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Fifty-four free tools, no account and
+The same formulas, without installing anything. Fifty-five free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -210,8 +210,9 @@ nothing uploaded:
 | [Billboard & out-of-home (OOH) campaign ROI calculator](https://hmadae.github.io/tools/billboard-ooh-campaign-roi-calculator.html) | Vehicles a day, occupants a vehicle, days in flight, notice rate, response rate, conversion rate, average order, gross margin, media rent, production & install, campaign months and orders per buyer become monthly impressions, media CPM, gross profit, campaign net profit, ROI, payback months, the traffic ladder, ten levers, five gates and Fix #1. |
 | [Gift card breakage, redemption & liability calculator](https://hmadae.github.io/tools/gift-card-breakage-redemption-liability-calculator.html) | Cards sold a month, face value, sale discount, redemption share, redemption lag, basket lift, gross margin, escheat share, card cost, payment fee, platform fee and float yield become face issued, cash collected, breakage kept, redemption sales, gross profit, program cost, float income, net contribution, the cards-a-month ladder, ten levers, five gates and Fix #1. |
 | [SaaS onboarding, implementation & payback calculator](https://hmadae.github.io/tools/saas-onboarding-implementation-payback-calculator.html) | New logos a month, ACV, implementation fee, implementation hours, training hours, hour cost, tooling cost, activation rate, time-to-live, gross margin, monthly churn and the fixed onboarding stack become onboarding cost, fee coverage, uncovered cost, payback months after go-live, first-year gross profit, net onboarding cost, the logos-a-month ladder, ten gate levers, five gates and Fix #1. |
+| [Field service contract rate, utilization & truck-roll calculator](https://hmadae.github.io/tools/field-service-contract-rate-utilization-truck-roll-calculator.html) | Technicians, working days, paid hours a day, on-site hours a day, visit hours a truck roll, first-visit fix rate, contract rate per billable hour, loaded tech cost, truck and dispatch cost, trip cost, parts share and fixed overhead become utilization, billable hours, truck rolls, billable revenue, delivery cost, contribution, contribution margin, bill-rate multiple, contribution per on-site hour, break-even utilization, the on-site-hours ladder, ten gate levers, five gates and Fix #1. |
 
-All fifty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All fifty-five tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
