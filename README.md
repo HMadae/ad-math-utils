@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Fifty-three free tools, no account and
+The same formulas, without installing anything. Fifty-four free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -209,8 +209,9 @@ nothing uploaded:
 | [Franchise royalty, ad-fund & franchisee payback calculator](https://hmadae.github.io/tools/franchise-royalty-ad-fund-franchisee-payback-calculator.html) | Average ticket, transactions a day, days open, continuing royalty, ad fund, local marketing, cost of goods, labor, card fees, rent, other fixed costs and the initial investment become gross sales, monthly franchisee EBITDA, EBITDA margin, payback months, the transactions-a-day ladder, ten levers, five gates and Fix #1. |
 | [Billboard & out-of-home (OOH) campaign ROI calculator](https://hmadae.github.io/tools/billboard-ooh-campaign-roi-calculator.html) | Vehicles a day, occupants a vehicle, days in flight, notice rate, response rate, conversion rate, average order, gross margin, media rent, production & install, campaign months and orders per buyer become monthly impressions, media CPM, gross profit, campaign net profit, ROI, payback months, the traffic ladder, ten levers, five gates and Fix #1. |
 | [Gift card breakage, redemption & liability calculator](https://hmadae.github.io/tools/gift-card-breakage-redemption-liability-calculator.html) | Cards sold a month, face value, sale discount, redemption share, redemption lag, basket lift, gross margin, escheat share, card cost, payment fee, platform fee and float yield become face issued, cash collected, breakage kept, redemption sales, gross profit, program cost, float income, net contribution, the cards-a-month ladder, ten levers, five gates and Fix #1. |
+| [SaaS onboarding, implementation & payback calculator](https://hmadae.github.io/tools/saas-onboarding-implementation-payback-calculator.html) | New logos a month, ACV, implementation fee, implementation hours, training hours, hour cost, tooling cost, activation rate, time-to-live, gross margin, monthly churn and the fixed onboarding stack become onboarding cost, fee coverage, uncovered cost, payback months after go-live, first-year gross profit, net onboarding cost, the logos-a-month ladder, ten gate levers, five gates and Fix #1. |
 
-All fifty-three tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All fifty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
