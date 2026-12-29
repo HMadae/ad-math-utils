@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Sixty-one free tools, no account and
+The same formulas, without installing anything. Sixty-two free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -217,8 +217,9 @@ nothing uploaded:
 | [Dental chair utilization, no-show & PPO write-off calculator](https://hmadae.github.io/tools/dental-chair-utilization-no-show-ppo-write-off-calculator.html) | Chairs, clinical days, chair hours a day, booked utilization, no-show share, fee a kept chair-hour, PPO write-off, lab & supplies, clinical pay, staff, occupancy and other overhead become open, booked and kept chair-hours, production, collections, operating profit, operating margin, overhead ratio, contribution a kept chair-hour, break-even utilization, the utilization ladder, twelve levers and five gates with Fix #1. |
 | [Auto repair shop labor rate, hours sold & parts margin calculator](https://hmadae.github.io/tools/auto-repair-shop-labor-rate-hours-sold-parts-margin-calculator.html) | Bays, open days a month, bay hours a day, billable hours sold, posted labor rate, service discount, parts-to-labor ratio, parts cost, technician pay a clock hour, payroll load, rent and other fixed cost become sold hours, effective labor rate, labor sales, parts sales, gross profit, technician payroll, revenue, operating profit, operating margin, cost ratio, contribution a sold hour, break-even hours sold, the hours-sold ladder, twelve levers and five gates with Fix #1. |
 | [Self-storage facility occupancy, concessions & NOI calculator](https://hmadae.github.io/tools/self-storage-facility-occupancy-concessions-noi-calculator.html) | Units, occupancy, average rent, concessions, ancillary a unit, card fee, move-ins, cost a move-in, payroll, payroll load, property cost and other fixed cost become occupied units, in-place gross rent, rent revenue, effective rent, ancillary revenue, revenue, economic occupancy, card fees, marketing, payroll, fixed cost, operating profit (NOI), operating margin, contribution an occupied unit, break-even revenue and occupancy, the occupancy ladder, twelve levers and five gates with Fix #1 — 400 units at 88% keep $31,564.48, 64.56% margin. |
+| [Gym & fitness studio membership churn, LTV, CAC payback & break-even members calculator](https://hmadae.github.io/tools/gym-fitness-studio-membership-churn-ltv-break-even-calculator.html) | Members, monthly dues, ancillary a member, join fee, monthly churn, new members, cost per new member, card fee, payroll, payroll load, facility cost and other fixed cost become churned members, net adds, equilibrium membership, lifetime, dues revenue, ancillary revenue, join fees, revenue, card fees, acquisition, payroll, fixed cost, operating profit, operating margin, member contribution, member LTV, LTV:CAC, CAC payback, break-even members and revenue, the churn ladder, twelve levers and five gates with Fix #1 — 600 members at 3.0% churn keep $16,417.45, 33.79% margin, 1.97-month CAC payback. |
 
-All sixty-one tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All sixty-two tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
