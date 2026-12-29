@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Fifty-nine free tools, no account and
+The same formulas, without installing anything. Sixty free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -215,8 +215,9 @@ nothing uploaded:
 | [Restaurant prime cost, seat-turn & break-even covers calculator](https://hmadae.github.io/tools/restaurant-prime-cost-seat-turn-break-even-covers-calculator.html) | Seats, open days, seat turns a day, average check, food cost, food waste, hourly labor, comps and voids, card fees, other variable cost a cover, rent and fixed cost become seat days, covers, revenue, food cost incl. waste, prime cost, contribution a cover, operating profit, operating margin, revenue per seat, break-even turns, the seat-turn ladder, twelve gate levers, five gates and Fix #1. |
 | [Trucking cost per mile, deadhead & break-even rate calculator](https://hmadae.github.io/tools/trucking-cost-per-mile-deadhead-break-even-rate-calculator.html) | Trucks, miles a truck a month, deadhead share, linehaul rate, fuel surcharge, mpg, diesel price, driver pay, maintenance, insurance, truck payment and overhead become total miles, loaded miles, fuel cost, variable cost a loaded mile, operating profit, operating margin, operating ratio, cost a loaded mile, break-even miles, the miles ladder, twelve levers and five gates with Fix #1. |
 | [Dental chair utilization, no-show & PPO write-off calculator](https://hmadae.github.io/tools/dental-chair-utilization-no-show-ppo-write-off-calculator.html) | Chairs, clinical days, chair hours a day, booked utilization, no-show share, fee a kept chair-hour, PPO write-off, lab & supplies, clinical pay, staff, occupancy and other overhead become open, booked and kept chair-hours, production, collections, operating profit, operating margin, overhead ratio, contribution a kept chair-hour, break-even utilization, the utilization ladder, twelve levers and five gates with Fix #1. |
+| [Auto repair shop labor rate, hours sold & parts margin calculator](https://hmadae.github.io/tools/auto-repair-shop-labor-rate-hours-sold-parts-margin-calculator.html) | Bays, open days a month, bay hours a day, billable hours sold, posted labor rate, service discount, parts-to-labor ratio, parts cost, technician pay a clock hour, payroll load, rent and other fixed cost become sold hours, effective labor rate, labor sales, parts sales, gross profit, technician payroll, revenue, operating profit, operating margin, cost ratio, contribution a sold hour, break-even hours sold, the hours-sold ladder, twelve levers and five gates with Fix #1. |
 
-All fifty-nine tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All sixty tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
