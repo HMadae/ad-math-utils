@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Sixty-three free tools, no account and
+The same formulas, without installing anything. Sixty-four free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -219,8 +219,9 @@ nothing uploaded:
 | [Self-storage facility occupancy, concessions & NOI calculator](https://hmadae.github.io/tools/self-storage-facility-occupancy-concessions-noi-calculator.html) | Units, occupancy, average rent, concessions, ancillary a unit, card fee, move-ins, cost a move-in, payroll, payroll load, property cost and other fixed cost become occupied units, in-place gross rent, rent revenue, effective rent, ancillary revenue, revenue, economic occupancy, card fees, marketing, payroll, fixed cost, operating profit (NOI), operating margin, contribution an occupied unit, break-even revenue and occupancy, the occupancy ladder, twelve levers and five gates with Fix #1 — 400 units at 88% keep $31,564.48, 64.56% margin. |
 | [Gym & fitness studio membership churn, LTV, CAC payback & break-even members calculator](https://hmadae.github.io/tools/gym-fitness-studio-membership-churn-ltv-break-even-calculator.html) | Members, monthly dues, ancillary a member, join fee, monthly churn, new members, cost per new member, card fee, payroll, payroll load, facility cost and other fixed cost become churned members, net adds, equilibrium membership, lifetime, dues revenue, ancillary revenue, join fees, revenue, card fees, acquisition, payroll, fixed cost, operating profit, operating margin, member contribution, member LTV, LTV:CAC, CAC payback, break-even members and revenue, the churn ladder, twelve levers and five gates with Fix #1 — 600 members at 3.0% churn keep $16,417.45, 33.79% margin, 1.97-month CAC payback. |
 | [Law firm billable hour utilization, realization & profit-per-partner calculator](https://hmadae.github.io/tools/law-firm-utilization-realization-profit-per-partner-calculator.html) | Attorneys, partners, available hours, utilization, standard rate, realization, collection, loaded attorney cost, support staff, overhead, marketing and other fixed cost become capacity hours, billable hours, standard value, write-downs, billed value, write-offs, collected revenue, the effective rate, attorney compensation, operating profit, operating margin, profit per partner, profit per attorney, break-even billable hours, break-even utilization, break-even attorneys and the break-even standard rate, the utilization ladder, twelve levers and five gates with Fix #1 — 8 attorneys at 70% utilization collect $279,982.08, 43.92% margin, $40,994.03 a partner. |
+| [Staffing agency bill rate, pay rate & gross margin calculator](https://hmadae.github.io/tools/staffing-agency-bill-rate-pay-rate-burden-gross-margin-calculator.html) | Contractors, hours a week, weeks a year, bill rate, pay rate, payroll burden, benefits an hour, deployment, recruiter cost, sales cost, overhead and tech & marketing become capacity hours, billed hours, the bench, billings, pay, payroll burden, benefits, contractor cost, gross profit, gross margin, spread, markup, loaded cost, SG&A, operating profit, operating margin, profit per contractor, recruiting cost a contractor, break-even billings, break-even billed hours, break-even deployment, break-even contractors and the break-even bill rate, the deployment ladder, twelve levers, five gates and Fix #1. |
 
-All sixty-three tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All sixty-four tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
