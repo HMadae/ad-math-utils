@@ -151,7 +151,7 @@ format at the point you show the number. Counts (`per_variant`, `total`,
 
 ## In a browser instead
 
-The same formulas, without installing anything. Sixty-seven free tools, no account and
+The same formulas, without installing anything. Sixty-eight free tools, no account and
 nothing uploaded:
 
 | Free tool | What it answers |
@@ -223,8 +223,9 @@ nothing uploaded:
 | [Commercial cleaning contract pricing, production rate & margin calculator](https://hmadae.github.io/tools/commercial-cleaning-contract-pricing-production-rate-margin-calculator.html) | Sites, square feet a site, visits a week, production rate, travel minutes, wage, payroll burden, supplies, contract price, field supervisor, sales & accounts and overhead become visits, hours, revenue, wages, payroll burden, labor cost, supplies, direct cost, gross profit, gross margin, loaded wage, gross profit a labor hour, SG&A, operating profit, operating margin, profit a site, price a square foot, price a visit, break-even revenue, break-even sites, break-even contract price, break-even production and break-even wage, the contract price ladder, twelve levers, five gates and Fix #1. |
 | [Solar installer price per watt, cost per watt & margin calculator](https://hmadae.github.io/tools/solar-installer-price-per-watt-cost-per-watt-margin-calculator.html) | Installs a month, system size, price a watt, equipment a watt, install labor a watt, permits a job, warranty reserve, sales commission, financing fee, sales & marketing, admin payroll and overhead become watts, revenue, equipment, install labor, permits, build cost, warranty reserve, commission, financing fee, direct cost a watt, gross profit, gross margin, SG&A, operating profit, operating margin, profit a job, break-even revenue, break-even jobs, break-even price a watt, break-even equipment and labor a watt, the price ladder, twelve levers, five gates and Fix #1. |
 | [Print shop price per 1,000 sheets, spoilage & margin calculator](https://hmadae.github.io/tools/print-shop-price-per-thousand-spoilage-press-rate-margin-calculator.html) | Jobs a month, run length, price per 1,000 sheets, paper and ink & plates a sheet, makeready and spoilage sheets a job, press speed, press hour cost, sales commission, sales & marketing, admin payroll and overhead become good sheets, spoilage, printed sheets, press hours, revenue, paper, ink & plates, press time, print cost, direct cost per 1,000 sheets, gross profit, gross margin, SG&A, operating profit, operating margin, profit a job, break-even revenue, break-even jobs, break-even price per 1,000, break-even paper, ink and press rate, the price ladder, thirteen levers, five gates and Fix #1. |
+| [Independent pharmacy reimbursement, DIR fee & front-end margin calculator](https://hmadae.github.io/tools/independent-pharmacy-reimbursement-dir-fee-front-end-margin-calculator.html) | Scripts a day, days open, reimbursement a script, drug cost a script, supplies a script, DIR fee %, front-end sales a day, front-end margin %, pharmacist payroll, technician payroll and overhead become scripts, Rx revenue, drug cost, supplies, Rx cost of goods, Rx gross profit, DIR fees, net Rx margin, front-end gross profit, total revenue, total gross profit, gross margin, payroll, SG&A, operating profit, operating margin, profit a script, break-even scripts, break-even reimbursement, break-even drug cost and DIR fee, the reimbursement ladder, fourteen levers, five gates and Fix #1. |
 
-All sixty-seven tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
+All sixty-eight tools and the actor list, on one page: [hmadae.github.io/tools](https://hmadae.github.io/tools/).
 
 The same studio also publishes [SupportGuard — Support Chat Copilot](https://hmadae.github.io/tools/supportguard.html),
 a free Chrome extension for Meta, Google, TikTok, Amazon and Shopify support chats: agent-reply
